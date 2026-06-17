@@ -1,0 +1,6 @@
+{
+  "name": "YUKON INDIA",
+  "description": "B2B lead-generation website for YUKON INDIA, manufacturer and supplier of laboratory glassware, plasticware, instruments, and chemicals since 1993.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

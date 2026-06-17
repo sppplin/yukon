@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Maven Pro", "Inter", ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Custom global focus rings & scroll-behavior */
+html {
+  scroll-behavior: smooth;
+  font-family: var(--font-sans);
+}
+
+body {
+  color: #1A1F26; /* ink-900 */
+}
+
+/* Ensure tapping is responsive on iOS devices and interactive elements are visible in focus states */
+*:focus-visible {
+  outline: 2px solid #E8590C; /* orange-600 */
+  outline-offset: 2px;
+}
+
+/* Infinite marquee animation for clients slider */
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  15% {
+    /* Subtle hold on first frame for organic feeling */
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marquee 25s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
